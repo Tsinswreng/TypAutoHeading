@@ -11,7 +11,7 @@
   labl: none,
   labl_nest: false,
   labl_constr: it => it.join(":"),
-  labl_from_title: it => lower(it),
+  labl_from_title: it => lower(it).replace(" ", "_"),
 ) = context {
   let labl = if labl == auto {
     assert(
